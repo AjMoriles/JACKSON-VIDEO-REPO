@@ -1,5 +1,7 @@
-# Clip Studio
+# JACKSON VIDEO REPO
 
+
+Clip Studio: turn long streams into finished vertical clips with Claude Code.
 Turn long stream VODs into finished vertical clips (9:16, captions, music, loudness) with Claude Code doing the editing.
 
 ## What's inside
